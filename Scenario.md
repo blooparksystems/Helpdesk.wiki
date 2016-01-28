@@ -1,0 +1,1 @@
+Company X is a b2b company, offering service to other companies and its employees. The employees, who are the final customers, can create and follow their orders through a company portal. Nowadays, when they have any issue related to the portal or to the process, it is necessary to contact Company X in order to solve it.
